@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 850" role="img" aria-label="მომავლის თბილისის სტილიზებული ილუსტრაცია">
+<defs>
+<linearGradient id="sky" x2="0" y2="1"><stop stop-color="#0b1026"/><stop offset=".65" stop-color="#193050"/><stop offset="1" stop-color="#52617b"/></linearGradient>
+<linearGradient id="river" x2="0.5" y2="1"><stop stop-color="#293c60"/><stop offset="1" stop-color="#080d20"/></linearGradient>
+<linearGradient id="tower" x2="1" y2=".3"><stop stop-color="#152b4e"/><stop offset="1" stop-color="#0b142b"/></linearGradient>
+<radialGradient id="moon"><stop stop-color="#d8f0ff"/><stop offset=".64" stop-color="#9cc9ef"/><stop offset="1" stop-color="#6c8ed2"/></radialGradient>
+<pattern id="windows" width="21" height="25" patternUnits="userSpaceOnUse"><path d="M4 5h6v11H4z" fill="#8ec7ff" opacity=".48"/><path d="M13 5h4v11h-4z" fill="#f0d4a3" opacity=".3"/></pattern>
+<pattern id="small" width="12" height="16" patternUnits="userSpaceOnUse"><rect x="3" y="4" width="4" height="7" fill="#91b9de" opacity=".46"/></pattern>
+<filter id="glow"><feGaussianBlur stdDeviation="5" result="b"/><feMerge><feMergeNode in="b"/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+</defs>
+<path fill="url(#sky)" d="M0 0h1400v850H0z"/>
+<g fill="#b7deff" opacity=".8"><circle cx="105" cy="119" r="1.5"/><circle cx="315" cy="64" r="2"/><circle cx="439" cy="148" r="1"/><circle cx="638" cy="60" r="1.6"/><circle cx="839" cy="97" r="1.2"/><circle cx="1284" cy="105" r="1.7"/><circle cx="1342" cy="220" r="2"/><circle cx="1176" cy="46" r="1.5"/><circle cx="563" cy="228" r="1.5"/><circle cx="1060" cy="208" r="1.1"/></g>
+<circle cx="1006" cy="282" r="173" fill="#8db9f7" opacity=".07"/><circle cx="1006" cy="282" r="151" fill="none" stroke="#89bbff" opacity=".19" stroke-dasharray="2 12"/><circle cx="1006" cy="282" r="122" fill="url(#moon)" opacity=".68"/><g fill="none" stroke="#bce6ff" opacity=".2"><ellipse cx="1006" cy="282" rx="94" ry="120"/><ellipse cx="1006" cy="282" rx="42" ry="120"/><path d="M884 282h244M905 220h201M905 344h201"/></g>
+<path d="M0 440L135 325 268 387 407 282 571 391 716 313 852 420 996 316 1150 406 1280 298 1400 378V640H0z" fill="#223656"/>
+<path d="M0 487L185 394 360 460 507 369 660 480 804 390 940 471 1101 395 1240 453 1400 359V670H0z" fill="#182b49"/>
+<!-- hill fort silhouette -->
+<path d="M10 528L94 469 150 450 213 461 277 430 350 468 397 524z" fill="#101c34"/>
+<path d="M90 459v-42h26v-19h12v19h28v30h28v-30h14v-15h13v15h19v33h34v-52h19v-15h13v15h18v21h29v44z" fill="#16223a" stroke="#7483ac" stroke-width="2"/>
+<g fill="#f4bc80" opacity=".8"><rect x="110" y="430" width="4" height="10"/><rect x="207" y="428" width="4" height="12"/><rect x="289" y="416" width="4" height="16"/></g>
+<!-- futuristic skyline -->
+<g stroke="#7398c8" stroke-width="1" fill="url(#tower)">
+<path d="M580 571V359l63-21 17 233z"/><path d="M668 570V289l29-38 26 38v281z"/><path d="M733 574V408h82v166z"/><path d="M826 575V234l41-35 46 35v341z"/><path d="M923 575V349l55-37 45 37v226z"/><path d="M1033 575V431l64-14v158z"/><path d="M1110 575V293l52-63 31 63v282z"/><path d="M1210 575V374l67-38 42 38v201z"/><path d="M1323 575V472h77v103z"/>
+</g><g fill="url(#windows)"><path d="M586 365l52-19 11 220h-63z"/><path d="M678 293h35v272h-35z"/><path d="M744 418h62v148h-62z"/><path d="M838 245h63v321h-63z"/><path d="M935 365h77v201h-77z"/><path d="M1044 446h44v120h-44z"/><path d="M1120 303h60v263h-60z"/><path d="M1221 389h83v177h-83z"/><path d="M1330 486h70v80h-70z"/></g>
+<g stroke="#83d3ff" fill="none" stroke-width="2" opacity=".8" filter="url(#glow)"><path d="M697 252v-42M869 200v-37M1163 231v-60M832 241v308M913 241v308M671 289v270M1120 293v258"/><path d="M829 263h84M829 357h84M1112 327h80M1212 397h100"/></g>
+<!-- old town -->
+<g stroke="#544e64" stroke-width="1.5">
+<path d="M0 567v-69h94v69z" fill="#343343"/><path d="M0 500l45-24 49 24" fill="#59474e"/><path d="M87 579v-87h97v87z" fill="#5b514e"/><path d="M83 495l54-33 55 33" fill="#774e54"/><path d="M178 580v-57h88v57z" fill="#3c414f"/><path d="M174 524l49-28 47 28" fill="#684b50"/><path d="M258 580v-104h83v104z" fill="#584747"/><path d="M250 479l46-30 52 30" fill="#7b5155"/><path d="M334 580v-74h88v74z" fill="#484655"/><path d="M329 507l52-25 45 25" fill="#644956"/>
+<path d="M437 580v-90h54v90z" fill="#555159"/><path d="M430 492l34-49 34 49z" fill="#82716e"/><path d="M463 443v-22m-8 8h16" stroke="#e5c9ad"/><path d="M418 580v-42h95v42z" fill="#585052"/>
+<path d="M509 580v-70h67v70z" fill="#484553"/><path d="M504 512l37-31 40 31z" fill="#764f52"/></g>
+<g fill="url(#small)"><path d="M5 506h83v64H5zM96 506h78v70H96zM183 533h73v41h-73zM268 485h62v87h-62zM346 519h65v53h-65zM517 522h51v51h-51z"/></g>
+<g stroke="#d9a874" opacity=".72" fill="none"><path d="M87 537h97m-97 0v9h97v-9M258 523h83v9h-83zM334 548h88v8h-88z"/></g>
+<path d="M0 580h1400v270H0z" fill="url(#river)"/>
+<path d="M0 579q420-35 720 7t680-7" fill="none" stroke="#cab48d" stroke-width="4" opacity=".75"/>
+<g stroke-linecap="round" opacity=".36" stroke-width="3"><path stroke="#80c8fa" d="M690 600h160m48 36h199m-390 37h180m100 17h234m-430 65h190M1110 604h223M470 630h119M40 606h214"/><path stroke="#e8a97d" d="M55 637h156m60 25h140M40 720h330M355 609h111m74 90h100"/></g>
+<!-- bridge of peace -->
+<path d="M475 640Q755 470 1010 640" fill="none" stroke="#b9dded" stroke-width="11" opacity=".7"/>
+<path d="M475 640Q755 510 1010 640" fill="none" stroke="#637fba" stroke-width="5"/>
+<path d="M462 642h559" stroke="#d4eafd" stroke-width="5"/>
+<g stroke="#91b5d9" opacity=".65"><path d="M500 626v16M551 599v43M610 574v68M670 559v83M728 550v92M788 553v89M850 568v74M909 591v51M971 619v23"/></g>
+<g filter="url(#glow)" fill="#abdcff"><circle cx="475" cy="641" r="3"/><circle cx="600" cy="641" r="3"/><circle cx="725" cy="641" r="3"/><circle cx="850" cy="641" r="3"/><circle cx="1008" cy="641" r="3"/></g>
+<!-- light trails -->
+<g stroke="#93caff" opacity=".48" fill="none"><path d="M1020 183q147-35 329-22"/><path d="M1000 188q168-9 352-19" stroke-dasharray="22 14"/><path d="M723 129h136" stroke-dasharray="29 15"/></g>
+</svg>

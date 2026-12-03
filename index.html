@@ -1,0 +1,89 @@
+<!doctype html>
+<html lang="ka">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#090e1d"><meta name="description" content="ინტერაქტიული მოგზაურობა ქართული ენის მომავალში — ქართული ენა 2050 წელს.">
+<title>ქართული ენა 2050 წელს — ციფრული მოგზაურობა</title>
+<link rel="icon" href="favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="style.css">
+<script src="app.js" defer></script>
+</head>
+<body>
+<a class="skip" href="#main">მთავარ შინაარსზე გადასვლა</a>
+<header class="header"><div class="nav wrap">
+<a class="brand" href="#top" aria-label="მთავარი გვერდი"><span class="brand-icon">ა</span><span>ენა<span class="brand-year">2050</span><small>მომავლის არქივი</small></span></a>
+<nav aria-label="გვერდის ნავიგაცია"><a href="#time">დროის მანქანა</a><a href="#change">ცვლილებები</a><a href="#futures">მომავლის სცენარები</a><a href="#sources">წყაროები</a></nav>
+<a class="nav-button" href="#letter">წერილი მომავლიდან</a>
+</div></header>
+<main id="main">
+<section id="top" class="hero">
+<div class="hero-art" aria-hidden="true"></div><div class="hero-shade"></div>
+<div class="wrap hero-content">
+<div class="eyebrow"><span class="status"></span> ინტერაქტიული საგანმანათლებლო პროექტი</div>
+<h1>ქართული ენა<br><span>2050</span> წელს</h1>
+<div class="hero-sub">2050 წელია. ისევ ისე ვსაუბრობთ ქართულად?</div>
+<p>იმოგზაურე დროში და აღმოაჩინე, როგორ შეიძლება ტექნოლოგიებმა, ინტერნეტმა და ჩვენმა ყოველდღიურმა არჩევანმა ქართული ენის მომავალი შეცვალოს.</p>
+<a href="#time" class="primary">მოგზაურობის დაწყება <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16m-6-6 6 6 6-6"/></svg></a>
+</div>
+<div class="hero-coordinates"><span>თბილისი · წარმოსახვითი 2050</span><span>41°43′ N &nbsp; 44°47′ E</span></div>
+<div class="hero-letter" aria-hidden="true">ა</div>
+</section>
+<div class="intro-strip"><div class="wrap"><span class="tiny-title">ენა მუდმივად იცვლება</span><p>ცვლილება ბუნებრივია. მთავარი კითხვაა — როგორ შევქმნათ მომავალი, რომელშიც ქართული ენაც სრულფასოვნად ცხოვრობს?</p><span class="number">33 <small>ასო მხედრულში</small></span></div></div>
+<section class="section wrap" id="time">
+<div class="section-head"><div><p class="kicker"><span></span> დროის მანქანა</p><h2>ერთი სათქმელი.<br>სამი ეპოქა.</h2></div><p class="section-desc">შეცვალე წელი და შეადარე, როგორ შეიძლება სტუდენტების ერთი და იგივე საუბარი სხვადასხვა ეპოქაში ჟღერდეს.</p></div>
+<div class="timeline-box">
+<div class="era-tabs" role="group" aria-label="აირჩიე ეპოქა">
+<button class="era-tab" data-era="1990" aria-pressed="false"><strong>1990</strong><small>წარსული</small></button>
+<button class="era-tab active" data-era="2026" aria-pressed="true"><strong>2026</strong><small>აწმყო</small></button>
+<button class="era-tab" data-era="2050" aria-pressed="false"><strong>2050</strong><small>შესაძლო მომავალი</small></button>
+<span class="timeline-line" aria-hidden="true"></span>
+</div>
+<div class="era-content" id="era-content" data-mode="present">
+<div class="era-explanation" aria-live="polite"><span class="era-label" id="era-label">ციფრული ეპოქა</span><h3 id="era-title">საუბარი შეტყობინებებში</h3><p id="era-desc">სწრაფი მიმოწერა, შემოკლებული ფორმები და ინგლისურიდან შემოსული ტერმინები ხშირად გვხვდება არაფორმალურ კომუნიკაციაში.</p><div class="future-language" id="future-language" hidden><div class="future-language-label">შეადარე მომავლის ორი ენობრივი ვარიანტი</div><div class="future-language-toggle" role="group" aria-label="2050 წლის ენობრივი სცენარი"><button type="button" data-language="loan" aria-pressed="true">უცხოური ტერმინები</button><button type="button" data-language="geo" aria-pressed="false">ქართული შესატყვისები</button></div><p id="language-explanation" class="language-explanation"></p></div><div class="era-tags" id="era-tags"><span>დედლაინი</span><span>უნი</span><span>მესიჯი</span></div></div>
+<div class="device-stage" id="device-stage">
+<div class="device" id="device">
+<div class="device-header"><span class="device-logo" id="device-icon">✳</span><div><strong id="device-name">ნინი</strong><small id="device-sub">ონლაინ</small></div><span class="device-date" id="device-date">2026</span></div>
+<div class="messages" id="messages"><p class="bubble incoming">ჰაი! ხვალ უნიში შევხვდეთ?</p><p class="bubble outgoing">კი, პროექტის დედლაინი გვაქვს.</p><p class="bubble incoming">კაი, მერე დამიმესიჯე ✨</p></div>
+<div class="device-bottom" id="device-bottom">შეტყობინება <span>➤</span></div>
+</div>
+</div>
+</div><p class="note"><span aria-hidden="true">ⓘ</span> ყველა დიალოგი ავტორის მიერ შექმნილი, საილუსტრაციო მაგალითია; ისინი არც ისტორიული ჩანაწერებია და არც ზუსტი პროგნოზები.</p>
+</div>
+</section>
+<section class="section change-section" id="change"><div class="wrap">
+<div class="section-head"><div><p class="kicker"><span></span> ცვლილების ძალები</p><h2>რა აყალიბებს<br>ენის მომავალს?</h2></div><p class="section-desc">ოთხი ძალა, რომელიც ჩვენი კომუნიკაციის საშუალებებს უკვე ცვლის და რომლის გავლენაც მომავალში შეიძლება გაძლიერდეს.</p></div>
+<div class="forces">
+<article class="force"><div class="force-art art-ai" aria-hidden="true"><svg viewBox="0 0 200 100"><path d="M100 11v78M15 50h170M45 12l110 76M155 12 45 88" stroke="currentColor" opacity=".4" fill="none"/><g stroke="currentColor" fill="#10233b"><circle cx="100" cy="50" r="26"/><circle cx="100" cy="11" r="5"/><circle cx="100" cy="89" r="5"/><circle cx="15" cy="50" r="5"/><circle cx="185" cy="50" r="5"/><circle cx="45" cy="12" r="6"/><circle cx="155" cy="88" r="6"/><circle cx="155" cy="12" r="6"/><circle cx="45" cy="88" r="6"/></g><text x="100" y="58" text-anchor="middle" fill="currentColor" font-size="22" font-family="sans-serif" font-weight="bold">AI</text></svg></div><h3>ხელოვნური ინტელექტი</h3><p>თარგმანი, ხმოვანი ამოცნობა და ტექსტის გენერირება ქართულად ცოდნაზე წვდომას გაზრდის — თუ სისტემები ენას კარგად დაუჭერს მხარს.</p></article>
+<article class="force"><div class="force-art art-social" aria-hidden="true"><svg viewBox="0 0 200 100" fill="none" stroke="currentColor" stroke-width="2"><rect x="65" y="7" width="69" height="86" rx="10"/><rect x="73" y="16" width="53" height="62" rx="4" opacity=".45"/><path d="M44 34h48a6 6 0 0 1 6 6v14a6 6 0 0 1-6 6H62l-12 10V60h-6a6 6 0 0 1-6-6V40a6 6 0 0 1 6-6z" fill="#153248"/><path d="M48 45h36M48 51h22"/><path d="M115 26h45a6 6 0 0 1 6 6v13a6 6 0 0 1-6 6h-4v11l-12-11h-29z" fill="#153248"/><path d="M124 37h31M124 43h18"/><circle cx="99" cy="85" r="2"/></svg></div><h3>სოციალური ქსელები</h3><p>მოკლე ტექსტები, ემოჯები და ინტერნეტჟარგონი მეტყველებას ახალ ფუნქციებს მატებს. არაფორმალური ენა ყოველთვის სალიტერატურო ნორმა არ არის.</p></article>
+<article class="force"><div class="force-art art-globe" aria-hidden="true"><svg viewBox="0 0 200 100" fill="none" stroke="currentColor"><circle cx="100" cy="50" r="41"/><ellipse cx="100" cy="50" rx="20" ry="41"/><ellipse cx="100" cy="50" rx="41" ry="18"/><path d="M59 50h82M100 9v82"/><g stroke-width="2"><path d="M17 22q83 3 150 60M22 80q53-74 159-52" stroke-dasharray="4 5"/><circle cx="17" cy="22" r="4" fill="currentColor"/><circle cx="167" cy="82" r="4" fill="currentColor"/><circle cx="181" cy="28" r="4" fill="currentColor"/></g></svg></div><h3>გლობალიზაცია</h3><p>კონტაქტი სხვა ენებთან ახალ სიტყვებსა და იდეებს გვაცნობს. ერთ-ერთი ამოცანაა ქართული ტერმინების შექმნა და საჭიროებისამებრ გამოყენება.</p></article>
+<article class="force"><div class="force-art art-tech" aria-hidden="true"><svg viewBox="0 0 200 100" fill="none" stroke="currentColor" stroke-width="1.8"><path d="m40 40 20-12h80l20 12-8 32-30-8-8-15H86l-8 15-30 8z" fill="#202945"/><path d="M48 44h32v15l-27 6zM120 44h32l-5 21-27-6z"/><path d="M100 29V13m-15 8h30M20 50h14m132 0h14M65 83v9m70-9v9" stroke-dasharray="3 4"/><path d="M89 36h22" stroke-width="3"/></svg></div><h3>ახალი ტექნოლოგიები</h3><p>ახალ ცნებებს სახელები სჭირდება. ვირტუალური გარემო და ახალი საკომუნიკაციო საშუალებები ქართული ლექსიკის გაფართოების შესაძლებლობაა.</p></article>
+</div><p class="source-note">კვლევითი საფუძველი: <a href="https://www.unesco.org/en/global-roadmap-multilingualism" target="_blank" rel="noopener">UNESCO — მრავალენოვნება ციფრულ ეპოქაში</a>.</p>
+</div></section>
+<section class="section wrap" id="words">
+<div class="section-head"><div><p class="kicker"><span></span> ცოცხალი ლექსიკონი</p><h2>რას ვამბობთ.<br>რას ვგულისხმობთ.</h2></div><p class="section-desc">სიტყვებს შეუძლიათ თანაარსებობა. გადართე რეჟიმი და ნახე, როგორ ჟღერს ერთი და იგივე შეტყობინება ქართული შესატყვისებით.</p></div>
+<div class="word-play"><div class="word-panel"><div class="word-toggle" role="group" aria-label="მეტყველების სტილი"><button id="loan-btn" aria-pressed="true">გავრცელებული</button><button id="geo-btn" aria-pressed="false">ქართული შესატყვისები</button></div><div class="quote-label">სტუდენტის შეტყობინება</div><div id="word-sentence" aria-live="polite" class="word-sentence">პროექტის <mark>დედლაინი</mark> ხვალაა. <mark>სქრინშოტი</mark> გამომიგზავნე და მერე <mark>ფიდბექი</mark> მომეცი.</div><p class="note">გადართე და დააკვირდი: აზრი იგივე რჩება, სიტყვები იცვლება.</p></div><div class="word-list"><div class="word-head"><span>გავრცელებული ფორმა</span><span>ქართული შესატყვისი</span></div><div><span>დედლაინი</span><strong>ბოლო ვადა</strong></div><div><span>ფიდბექი</span><strong>უკუკავშირი</strong></div><div><span>აფდეითი</span><strong>განახლება</strong></div><div><span>ფოლოვერი</span><strong>გამომწერი</strong></div><div><span>ლაივი</span><strong>პირდაპირი ეთერი</strong></div><div><span>კონტენტი</span><strong>შინაარსი</strong></div><div><span>სქრინშოტი</span><strong>ეკრანის ანაბეჭდი</strong></div></div></div>
+<p class="source-note">ეს არის კონტექსტური შესატყვისების მაგალითები და არა ყველა ნასესხები ფორმის მცდარად გამოცხადება. <a href="https://terminology.ice.tsu.ge/terminology/article/view/70" target="_blank" rel="noopener">ტერმინოლოგიური პრობლემები ქართულ თარგმანში</a>.</p>
+</section>
+<section class="section futures-section" id="futures"><div class="wrap">
+<div class="section-head"><div><p class="kicker"><span></span> ორი შესაძლო სცენარი</p><h2>ერთი ენა.<br>ორი მომავალი.</h2></div><p class="section-desc">როგორ ვიმოქმედებთ დღეს, იმაზეა დამოკიდებული, რამდენად სრულფასოვნად იქნება ქართული წარმოდგენილი ხვალინდელ ციფრულ სამყაროში.</p></div>
+<div class="future-grid">
+<article class="future-card erosion"><div class="future-visual"><div class="future-globe" aria-hidden="true">ა</div><div class="future-words" aria-hidden="true"><span>UPDATE</span><span>SYNC</span><span>AI</span><span>LIVE</span></div><span class="future-year">2050 / A</span></div><div class="future-body"><span class="scenario-label">წარმოსახვითი სცენარი A</span><h3>ენა, რომელიც სივრცეს კარგავს</h3><p>ტექნოლოგიური რესურსები მეტწილად უცხო ენებზეა. ზოგ საკითხზე ქართულად ინფორმაციის მოძიება და ახალი ცნებების გადმოცემა რთულდება.</p><ul><li>ქართულენოვანი ციფრული მასალის სიმცირე</li><li>ზოგ სფეროში ქართული ტერმინების ნაკლებობა</li><li>ახალ ტექნოლოგიებზე არათანაბარი წვდომა</li></ul><button class="future-select" data-future="a" aria-pressed="false">ამ სცენარის ნახვა</button></div></article>
+<article class="future-card revival"><div class="future-visual"><div class="future-globe" aria-hidden="true">ა</div><div class="future-words" aria-hidden="true"><span>ცოდნა</span><span>სიტყვა</span><span>ენა</span><span>ხვალ</span></div><span class="future-year">2050 / B</span></div><div class="future-body"><span class="scenario-label">წარმოსახვითი სცენარი B</span><h3>ქართული ენის ციფრული აღორძინება</h3><p>ქართული ხელმისაწვდომია განათლებაში, მეცნიერებასა და ტექნოლოგიებში. ახალი სიტყვები იქმნება და ენა ციფრული ცხოვრების სრულფასოვანი ნაწილია.</p><ul><li>ქართულენოვანი ხმოვანი ასისტენტები</li><li>ციფრული ლექსიკონები და საგანმანათლებლო რესურსები</li><li>ახალი ქართული ტერმინების განვითარება</li></ul><button class="future-select" data-future="b" aria-pressed="false">ამ სცენარის ნახვა</button></div></article>
+</div>
+<div class="future-dialog" id="future-dialog" aria-live="polite"><span>აირჩიე ერთ-ერთი სცენარი და წარმოიდგინე, როგორ გამოიყურება ამ სამყაროში ჩვეულებრივი დღე.</span></div>
+<p class="note">ეს ორი ამბავი შემოქმედებითი კონცეფციაა. რეალური მომავალი მრავალფეროვანი იქნება და არც ერთი სცენარი არ არის წინასწარმეტყველება.</p>
+</div></section>
+<section id="letter" class="section letter-section"><div class="wrap letter-layout"><div><p class="kicker"><span></span> წერილი 2050 წლიდან</p><div class="letter-year" aria-hidden="true">2050</div><h2>მომავალი<br>დღეს იწყება.</h2><p class="section-desc">შენი ყოველდღიური არჩევანი პატარა, მაგრამ მნიშვნელოვანი ნაწილია ქართული ენის მომავლისა.</p></div>
+<div class="letter-paper"><div class="letter-top"><span>თბილისი, 2050 წელი</span><span class="stamp">ა<br><small>2050</small></span></div><p>გამარჯობა,</p><p>დღეს ტექნოლოგიები ჩვენი ცხოვრების განუყოფელი ნაწილია. ბევრი სიტყვა შეიცვალა, ბევრი ახალი სიტყვა გაჩნდა. მაგრამ ჩვენი ენის მომავალი იმაზე აღმოჩნდა დამოკიდებული, როგორ ვეპყრობოდით მას ყოველდღიურად.</p><p>მადლობა ყველას, ვინც ქართულად ქმნიდა, წერდა, სწავლობდა და სხვებს ცოდნას უზიარებდა.</p><div class="signature">მომავლის ქართველი</div><small>ავტორის წარმოსახვითი წერილი</small></div></div>
+<div class="wrap reflection"><h3>შენ რას გააკეთებ ქართული ენის მომავლისთვის?</h3><div class="reflection-choices" role="group" aria-label="აირჩიე შენი ნაბიჯი"><button data-action="ქართულად უფრო მეტს წავიკითხავ">ქართულად მეტს წავიკითხავ</button><button data-action="ქართულად ციფრულ შინაარსს შევქმნი">ქართულად შინაარსს შევქმნი</button><button data-action="ქართული შესატყვისებით დავინტერესდები">ქართული შესატყვისებით დავინტერესდები</button></div><p id="reflection-result" aria-live="polite">აირჩიე ერთი ნაბიჯი.</p></div>
+</section>
+<section class="section wrap sources" id="sources"><p class="kicker"><span></span> კვლევითი საფუძველი</p><h2>წყაროები და პროექტის შესახებ</h2><p>პროექტი აერთიანებს ენობრივ საკითხებზე სანდო რესურსებსა და შემოქმედებით სცენარებს. ყველა მოგონილი დიალოგი და მომავლის ილუსტრაცია სპეციალურად ამ ნამუშევრისთვის შეიქმნა.</p><div class="source-grid">
+<a href="https://www.unesco.org/en/global-roadmap-multilingualism" target="_blank" rel="noopener"><strong>UNESCO</strong><small>მრავალენოვნების გლობალური გზამკვლევი ციფრულ ეპოქაში</small></a>
+<a href="https://clarino.uib.no/gnc/page?page-id=gnc-main-page" target="_blank" rel="noopener"><strong>ქართული ენის ეროვნული კორპუსი</strong><small>ქართული ტექსტებისა და ენობრივი ცვლილებების კვლევის რესურსი</small></a>
+<a href="https://enadep.gov.ge/news/69c40961c747c75b720bb08a" target="_blank" rel="noopener"><strong>სახელმწიფო ენის დეპარტამენტი</strong><small>ქართულ ენაში გავრცელებული შეცდომების ლექსიკონის წარდგენა</small></a>
+<a href="https://terminology.ice.tsu.ge/terminology/article/view/70" target="_blank" rel="noopener"><strong>ტერმინოლოგიური პრობლემები ქართულ თარგმანში</strong><small>თსუ · არნოლდ ჩიქობავას სახელობის ენათმეცნიერების ინსტიტუტი</small></a>
+</div><div class="author"><span class="brand-icon">ა</span><div><strong>ლუკა ვეკუა</strong><small>სასწავლო პროექტი · ქართული ენის ინტერნეტრესურსი · 2026</small></div></div></section>
+</main>
+<footer><div class="wrap"><a href="#top" class="brand-footer">ენა<span>2050</span></a><span>მომავლის ენა იქმნება დღეს.</span><a href="#top">გვერდის დასაწყისი ↑</a></div></footer>
+</body>
+</html>
